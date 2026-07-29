@@ -2,7 +2,7 @@
 layout: post
 title: Free Software Dev (MAC0470) First Debian Contribution
 date: 2026-07-07 18:01 -0300
-description: 'Comments on my first contribution to the linux kernel as part of the discipline "Free and Open Source Software Development" (MAC0470) of IME-USP' 
+description: 'Comments on my first contribution to the Debian Operational System as part of the discipline "Free and Open Source Software Development" (MAC0470) of IME-USP' 
 image: 
 category: academic
 tags: 
@@ -10,7 +10,7 @@ published: true
 sitemap: true
 ---
 
-# Linux Kernel Contribution
+# Debian Contribution
 
 ## Introduction
 
